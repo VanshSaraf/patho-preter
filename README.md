@@ -4,7 +4,7 @@ license: cc-by-nc-nd-3.0
 
 # 🧬 PathoPreter
 ## TRAIN YOURSELF FOR FREE ON [LIGHTNING.AI](http://LIGHTNING.AI) ON A100 40GB IN 6 HOURS UNDER THE FREE CREDITS!! (use Lambda labs!😉) See reproducible script section at end of readme!!
-
+ .
 ---
 
 ## 🏆 BuildRush Hackathon Submission
